@@ -1,7 +1,7 @@
 import '../consumer/async_value_extensions.dart';
 import '../../domain/entities/result_list_page.dart';
 import '../provider/pagination_provider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
