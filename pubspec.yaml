@@ -1,14 +1,14 @@
 name: firestore_repository_pattern
 description: Application scaffold for efficient firestore usage including pagination.
-version: 1.0.0
+version: 1.1.0
 homepage: https://github.com/oleo65/firestore-repository-pattern
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
-  flutter: ">=1.17.0"
+  flutter: ">=3.0.0"
 
 dependencies:
-  cloud_firestore: ^6.0.0
+  cloud_firestore: ^7.0.0
   flutter_hooks: ^0.21.0
   freezed_annotation: ^3.0.0
   riverpod_annotation: ^4.0.0
@@ -17,8 +17,9 @@ dependencies:
   flutter:
     sdk: flutter
 
+  material_ui: any
 dev_dependencies:
-  freezed: ^3.0.0
+  freezed: ^4.0.0
   build_runner: ^2.0.6
   riverpod_generator: ^4.0.0
 

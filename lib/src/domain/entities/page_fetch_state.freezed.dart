@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'page_fetch_state.dart';
@@ -9,6 +9,7 @@ part of 'page_fetch_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,25 +30,31 @@ mixin _$PageFetchState {
 
   @override
   bool operator ==(Object other) {
+    final _this = this as PageFetchState;
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is PageFetchState &&
-            (identical(other.isFetching, isFetching) ||
-                other.isFetching == isFetching) &&
-            (identical(other.isFetchingMore, isFetchingMore) ||
-                other.isFetchingMore == isFetchingMore) &&
-            (identical(other.hasData, hasData) || other.hasData == hasData) &&
-            (identical(other.hasError, hasError) ||
-                other.hasError == hasError));
+            (identical(other.isFetching, _this.isFetching) ||
+                other.isFetching == _this.isFetching) &&
+            (identical(other.isFetchingMore, _this.isFetchingMore) ||
+                other.isFetchingMore == _this.isFetchingMore) &&
+            (identical(other.hasData, _this.hasData) ||
+                other.hasData == _this.hasData) &&
+            (identical(other.hasError, _this.hasError) ||
+                other.hasError == _this.hasError));
   }
 
   @override
-  int get hashCode =>
-      Object.hash(runtimeType, isFetching, isFetchingMore, hasData, hasError);
+  int get hashCode {
+    final _this = this as PageFetchState;
+    return Object.hash(runtimeType, _this.isFetching, _this.isFetchingMore,
+        _this.hasData, _this.hasError);
+  }
 
   @override
   String toString() {
-    return 'PageFetchState(isFetching: $isFetching, isFetchingMore: $isFetchingMore, hasData: $hasData, hasError: $hasError)';
+    final _this = this as PageFetchState;
+    return 'PageFetchState(isFetching: ${_this.isFetching}, isFetchingMore: ${_this.isFetchingMore}, hasData: ${_this.hasData}, hasError: ${_this.hasError})';
   }
 }
 
@@ -79,7 +86,7 @@ class _$PageFetchStateCopyWithImpl<$Res>
     Object? hasData = null,
     Object? hasError = null,
   }) {
-    return _then(_self.copyWith(
+    return _then(PageFetchState(
       isFetching: null == isFetching
           ? _self.isFetching
           : isFetching // ignore: cast_nullable_to_non_nullable
@@ -308,8 +315,10 @@ class _PageFetchState extends PageFetchState {
   }
 
   @override
-  int get hashCode =>
-      Object.hash(runtimeType, isFetching, isFetchingMore, hasData, hasError);
+  int get hashCode {
+    return Object.hash(
+        runtimeType, isFetching, isFetchingMore, hasData, hasError);
+  }
 
   @override
   String toString() {

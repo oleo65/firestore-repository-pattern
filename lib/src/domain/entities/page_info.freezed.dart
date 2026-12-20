@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'page_info.dart';
@@ -9,6 +9,7 @@ part of 'page_info.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -25,19 +26,24 @@ mixin _$PageInfo {
 
   @override
   bool operator ==(Object other) {
+    final _this = this as PageInfo;
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is PageInfo &&
-            (identical(other.hasNextPage, hasNextPage) ||
-                other.hasNextPage == hasNextPage));
+            (identical(other.hasNextPage, _this.hasNextPage) ||
+                other.hasNextPage == _this.hasNextPage));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, hasNextPage);
+  int get hashCode {
+    final _this = this as PageInfo;
+    return Object.hash(runtimeType, _this.hasNextPage);
+  }
 
   @override
   String toString() {
-    return 'PageInfo(hasNextPage: $hasNextPage)';
+    final _this = this as PageInfo;
+    return 'PageInfo(hasNextPage: ${_this.hasNextPage})';
   }
 }
 
@@ -63,8 +69,8 @@ class _$PageInfoCopyWithImpl<$Res> implements $PageInfoCopyWith<$Res> {
   $Res call({
     Object? hasNextPage = null,
   }) {
-    return _then(_self.copyWith(
-      hasNextPage: null == hasNextPage
+    return _then(PageInfo(
+      null == hasNextPage
           ? _self.hasNextPage
           : hasNextPage // ignore: cast_nullable_to_non_nullable
               as bool,
@@ -251,7 +257,9 @@ class _PageInfo implements PageInfo {
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, hasNextPage);
+  int get hashCode {
+    return Object.hash(runtimeType, hasNextPage);
+  }
 
   @override
   String toString() {

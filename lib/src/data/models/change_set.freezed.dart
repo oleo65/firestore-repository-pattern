@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'change_set.dart';
@@ -9,6 +9,7 @@ part of 'change_set.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -26,21 +27,26 @@ mixin _$ChangeSet {
 
   @override
   bool operator ==(Object other) {
+    final _this = this as ChangeSet;
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is ChangeSet &&
-            (identical(other.id, id) || other.id == id) &&
+            (identical(other.id, _this.id) || other.id == _this.id) &&
             const DeepCollectionEquality()
-                .equals(other.changedFields, changedFields));
+                .equals(other.changedFields, _this.changedFields));
   }
 
   @override
-  int get hashCode => Object.hash(
-      runtimeType, id, const DeepCollectionEquality().hash(changedFields));
+  int get hashCode {
+    final _this = this as ChangeSet;
+    return Object.hash(runtimeType, _this.id,
+        const DeepCollectionEquality().hash(_this.changedFields));
+  }
 
   @override
   String toString() {
-    return 'ChangeSet(id: $id, changedFields: $changedFields)';
+    final _this = this as ChangeSet;
+    return 'ChangeSet(id: ${_this.id}, changedFields: ${_this.changedFields})';
   }
 }
 
@@ -67,12 +73,12 @@ class _$ChangeSetCopyWithImpl<$Res> implements $ChangeSetCopyWith<$Res> {
     Object? id = null,
     Object? changedFields = null,
   }) {
-    return _then(_self.copyWith(
-      id: null == id
+    return _then(ChangeSet(
+      null == id
           ? _self.id
           : id // ignore: cast_nullable_to_non_nullable
               as String,
-      changedFields: null == changedFields
+      null == changedFields
           ? _self.changedFields
           : changedFields // ignore: cast_nullable_to_non_nullable
               as Map<String, dynamic>,
@@ -236,7 +242,7 @@ extension ChangeSetPatterns on ChangeSet {
 /// @nodoc
 
 class _ChangeSet implements ChangeSet {
-  _ChangeSet(this.id, final Map<String, dynamic> changedFields)
+  _ChangeSet(this.id, Map<String, dynamic> changedFields)
       : _changedFields = changedFields;
 
   @override
@@ -264,12 +270,14 @@ class _ChangeSet implements ChangeSet {
             other is _ChangeSet &&
             (identical(other.id, id) || other.id == id) &&
             const DeepCollectionEquality()
-                .equals(other._changedFields, _changedFields));
+                .equals(other.changedFields, _changedFields));
   }
 
   @override
-  int get hashCode => Object.hash(
-      runtimeType, id, const DeepCollectionEquality().hash(_changedFields));
+  int get hashCode {
+    return Object.hash(
+        runtimeType, id, const DeepCollectionEquality().hash(_changedFields));
+  }
 
   @override
   String toString() {
