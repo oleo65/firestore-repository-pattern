@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'update_container.dart';
@@ -9,6 +9,7 @@ part of 'update_container.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -27,23 +28,28 @@ mixin _$UpdateContainer<T extends MapConvertMixin> {
 
   @override
   bool operator ==(Object other) {
+    final _this = this as UpdateContainer<T>;
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is UpdateContainer<T> &&
-            const DeepCollectionEquality().equals(other.entity, entity) &&
+            const DeepCollectionEquality().equals(other.entity, _this.entity) &&
             const DeepCollectionEquality()
-                .equals(other.updatedProperties, updatedProperties));
+                .equals(other.updatedProperties, _this.updatedProperties));
   }
 
   @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      const DeepCollectionEquality().hash(entity),
-      const DeepCollectionEquality().hash(updatedProperties));
+  int get hashCode {
+    final _this = this as UpdateContainer<T>;
+    return Object.hash(
+        runtimeType,
+        const DeepCollectionEquality().hash(_this.entity),
+        const DeepCollectionEquality().hash(_this.updatedProperties));
+  }
 
   @override
   String toString() {
-    return 'UpdateContainer<$T>(entity: $entity, updatedProperties: $updatedProperties)';
+    final _this = this as UpdateContainer<T>;
+    return 'UpdateContainer<$T>(entity: ${_this.entity}, updatedProperties: ${_this.updatedProperties})';
   }
 }
 
@@ -72,12 +78,12 @@ class _$UpdateContainerCopyWithImpl<T extends MapConvertMixin, $Res>
     Object? entity = null,
     Object? updatedProperties = null,
   }) {
-    return _then(_self.copyWith(
-      entity: null == entity
+    return _then(UpdateContainer(
+      null == entity
           ? _self.entity
           : entity // ignore: cast_nullable_to_non_nullable
               as T,
-      updatedProperties: null == updatedProperties
+      null == updatedProperties
           ? _self.updatedProperties
           : updatedProperties // ignore: cast_nullable_to_non_nullable
               as List<String>,
@@ -242,7 +248,7 @@ extension UpdateContainerPatterns<T extends MapConvertMixin>
 /// @nodoc
 
 class _UpdateContainer<T extends MapConvertMixin> extends UpdateContainer<T> {
-  _UpdateContainer(this.entity, final List<String> updatedProperties)
+  _UpdateContainer(this.entity, List<String> updatedProperties)
       : _updatedProperties = updatedProperties,
         super._();
 
@@ -272,14 +278,14 @@ class _UpdateContainer<T extends MapConvertMixin> extends UpdateContainer<T> {
             other is _UpdateContainer<T> &&
             const DeepCollectionEquality().equals(other.entity, entity) &&
             const DeepCollectionEquality()
-                .equals(other._updatedProperties, _updatedProperties));
+                .equals(other.updatedProperties, _updatedProperties));
   }
 
   @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      const DeepCollectionEquality().hash(entity),
-      const DeepCollectionEquality().hash(_updatedProperties));
+  int get hashCode {
+    return Object.hash(runtimeType, const DeepCollectionEquality().hash(entity),
+        const DeepCollectionEquality().hash(_updatedProperties));
+  }
 
   @override
   String toString() {

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'result_list_page.dart';
@@ -9,6 +9,7 @@ part of 'result_list_page.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,23 +29,31 @@ mixin _$ResultListPage<T> {
 
   @override
   bool operator ==(Object other) {
+    final _this = this as ResultListPage<T>;
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is ResultListPage<T> &&
-            const DeepCollectionEquality().equals(other.result, result) &&
-            (identical(other.pageInfo, pageInfo) ||
-                other.pageInfo == pageInfo) &&
-            (identical(other.pageFetchState, pageFetchState) ||
-                other.pageFetchState == pageFetchState));
+            const DeepCollectionEquality().equals(other.result, _this.result) &&
+            (identical(other.pageInfo, _this.pageInfo) ||
+                other.pageInfo == _this.pageInfo) &&
+            (identical(other.pageFetchState, _this.pageFetchState) ||
+                other.pageFetchState == _this.pageFetchState));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType,
-      const DeepCollectionEquality().hash(result), pageInfo, pageFetchState);
+  int get hashCode {
+    final _this = this as ResultListPage<T>;
+    return Object.hash(
+        runtimeType,
+        const DeepCollectionEquality().hash(_this.result),
+        _this.pageInfo,
+        _this.pageFetchState);
+  }
 
   @override
   String toString() {
-    return 'ResultListPage<$T>(result: $result, pageInfo: $pageInfo, pageFetchState: $pageFetchState)';
+    final _this = this as ResultListPage<T>;
+    return 'ResultListPage<$T>(result: ${_this.result}, pageInfo: ${_this.pageInfo}, pageFetchState: ${_this.pageFetchState})';
   }
 }
 
@@ -78,16 +87,16 @@ class _$ResultListPageCopyWithImpl<T, $Res>
     Object? pageInfo = null,
     Object? pageFetchState = null,
   }) {
-    return _then(_self.copyWith(
-      result: null == result
+    return _then(ResultListPage(
+      null == result
           ? _self.result
           : result // ignore: cast_nullable_to_non_nullable
               as Iterable<T>,
-      pageInfo: null == pageInfo
+      null == pageInfo
           ? _self.pageInfo
           : pageInfo // ignore: cast_nullable_to_non_nullable
               as PageInfo,
-      pageFetchState: null == pageFetchState
+      null == pageFetchState
           ? _self.pageFetchState
           : pageFetchState // ignore: cast_nullable_to_non_nullable
               as PageFetchState,
@@ -307,8 +316,10 @@ class _ResultListPage<T> implements ResultListPage<T> {
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType,
-      const DeepCollectionEquality().hash(result), pageInfo, pageFetchState);
+  int get hashCode {
+    return Object.hash(runtimeType, const DeepCollectionEquality().hash(result),
+        pageInfo, pageFetchState);
+  }
 
   @override
   String toString() {

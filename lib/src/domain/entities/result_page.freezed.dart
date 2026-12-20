@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'result_page.dart';
@@ -9,6 +9,7 @@ part of 'result_page.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -27,21 +28,26 @@ mixin _$ResultPage<T> {
 
   @override
   bool operator ==(Object other) {
+    final _this = this as ResultPage<T>;
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is ResultPage<T> &&
-            const DeepCollectionEquality().equals(other.result, result) &&
-            (identical(other.pageInfo, pageInfo) ||
-                other.pageInfo == pageInfo));
+            const DeepCollectionEquality().equals(other.result, _this.result) &&
+            (identical(other.pageInfo, _this.pageInfo) ||
+                other.pageInfo == _this.pageInfo));
   }
 
   @override
-  int get hashCode => Object.hash(
-      runtimeType, const DeepCollectionEquality().hash(result), pageInfo);
+  int get hashCode {
+    final _this = this as ResultPage<T>;
+    return Object.hash(runtimeType,
+        const DeepCollectionEquality().hash(_this.result), _this.pageInfo);
+  }
 
   @override
   String toString() {
-    return 'ResultPage<$T>(result: $result, pageInfo: $pageInfo)';
+    final _this = this as ResultPage<T>;
+    return 'ResultPage<$T>(result: ${_this.result}, pageInfo: ${_this.pageInfo})';
   }
 }
 
@@ -72,12 +78,12 @@ class _$ResultPageCopyWithImpl<T, $Res>
     Object? result = freezed,
     Object? pageInfo = null,
   }) {
-    return _then(_self.copyWith(
-      result: freezed == result
+    return _then(ResultPage(
+      freezed == result
           ? _self.result
           : result // ignore: cast_nullable_to_non_nullable
               as T,
-      pageInfo: null == pageInfo
+      null == pageInfo
           ? _self.pageInfo
           : pageInfo // ignore: cast_nullable_to_non_nullable
               as PageInfo,
@@ -277,8 +283,10 @@ class _ResultPage<T> implements ResultPage<T> {
   }
 
   @override
-  int get hashCode => Object.hash(
-      runtimeType, const DeepCollectionEquality().hash(result), pageInfo);
+  int get hashCode {
+    return Object.hash(
+        runtimeType, const DeepCollectionEquality().hash(result), pageInfo);
+  }
 
   @override
   String toString() {
